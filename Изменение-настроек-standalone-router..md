@@ -19,4 +19,5 @@
     </busconfig>`
 
 2) Запустить standalone router вместе с созданным конфигурационным файлом:
+
 `$ ./alljoyn-daemon --config-file=./SLAPconf.xml`

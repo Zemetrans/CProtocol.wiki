@@ -5,7 +5,7 @@
     <busconfig>    
         <type>alljoyn</type>
         <listen>unix:abstract=alljoyn</listen>
-        <listen>slap:type=uart,dev=/dev/ttyUSB1,baud=115200</listen> 
+        <listen>slap:type=can,dev=vcan0,self_can_id=0x3BA,peer_can_id=0x4BA,baud=1000000</listen>
         <listen>tcp:iface=*,port=9955</listen>
         <listen>udp:iface=*,port=9955</listen>
         <limit name="auth_timeout">20000</limit>
